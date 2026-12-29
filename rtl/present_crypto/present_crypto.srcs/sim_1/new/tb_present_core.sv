@@ -38,7 +38,7 @@ module tb_present_core;
     logic [63:0] mem_ct  [0:999];
 
     // Ket noi voi present_core
-    present_core dut (.*); // Cu phap SV tu dong noi day theo ten bien
+    present_core dut (.*); 
 
     always #5 clk = ~clk;  // Tao xung nhip 100MHz
 
